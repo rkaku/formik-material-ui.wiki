@@ -275,3 +275,38 @@ const SignupForm = () => {
   );
 };
 ```
+
+# AS
+
+```jsx
+// <input className="form-input" placeHolder="Jane"  />
+<Field name="firstName" className="form-input" placeholder="Jane" />
+
+// <textarea className="form-textarea"/></textarea>
+<Field name="message" as="textarea"  className="form-input"/>
+
+// <select className="my-select"/>
+<Field name="colors" as="select" className="my-select">
+  <option value="red">Red</option>
+  <option value="green">Green</option>
+  <option value="blue">Blue</option>
+</Field>
+```
+
+# styled-components/emotion
+
+```jsx
+// with styled-components/emotion
+const MyStyledInput = styled.input`
+  padding: .5em;
+  border: 1px solid #eee;
+  /* ... */
+`
+const MyStyledTextarea = MyStyledInput.withComponent('textarea');
+
+// <textarea  placeHolder="google.com"  />
+<Field name="website" as={MyStyledInput} placeHolder="google.com"/>
+
+// <textarea  placeHolder="Post a message..." rows={5}></textarea>
+<Field name="message" as={MyStyledTextArea} placeHolder="Post a message.." rows={4}/>
+```
