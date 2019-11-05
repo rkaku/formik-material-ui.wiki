@@ -84,8 +84,6 @@ const SignupForm = () => {
   // be called when the form is submitted
   const formik = useFormik({
     initialValues: {
-      firstName: '',
-      lastName: '',
       email: '',
     },
     validate,
@@ -93,4 +91,22 @@ const SignupForm = () => {
       alert(JSON.stringify(values, null, 2));
     },
   });
+```
+
+```jsx
+  return (
+    <form onSubmit={formik.handleSubmit}>
+      <label htmlFor="email">Email Address</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        onChange={formik.handleChange}
+        value={formik.values.email}
+      />
+      {formik.errors.email ? <div>{formik.errors.email}</div> : null}
+      <button type="submit">Submit</button>
+    </form>
+  );
+};
 ```
