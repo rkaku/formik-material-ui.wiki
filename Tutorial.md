@@ -304,7 +304,7 @@ const MyStyledInput = styled.input`
 `
 const MyStyledTextarea = MyStyledInput.withComponent('textarea');
 
-// <textarea  placeHolder="google.com"></textarea>
+// placeHolder="google.com"
 <Field name="website" as={MyStyledInput} placeHolder="google.com"/>
 
 // <textarea  placeHolder="Post a message..." rows={5}></textarea>
