@@ -3,23 +3,29 @@
 ### After "change" events/methods (things that updatevalues)
 
 handleChange
+
 setFieldValue
+
 setValues
 
 ### After "blur" events/methods (things that update touched)
 
 handleBlur
+
 setTouched
+
 setFieldTouched
 
 ### Whenever submission is attempted
 
 handleSubmit
+
 submitForm
 
 ### There are also imperative helper methods provided to you via Formik's render/injected props which you can use to imperatively call validation.
 
 validateForm
+
 validateField
 
 ```jsx
