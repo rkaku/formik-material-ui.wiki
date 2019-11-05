@@ -3,3 +3,5 @@
 ```
 
 # yarn add formik
+
+# yarn add yup
