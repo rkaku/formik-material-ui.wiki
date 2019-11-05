@@ -154,3 +154,35 @@ const validate = values => {
         <div>{formik.errors.email}</div>
       ) : null}
 ```
+
+# Schema Validation with Yup
+
+```js
+import React from 'react';
+import { useFormik } from 'formik';
+import * as Yup from 'yup';
+```
+
+```js
+  const formik = useFormik({
+    initialValues: {
+      firstName: '',
+      lastName: '',
+      email: '',
+    },
+    validationSchema: Yup.object({
+      firstName: Yup.string()
+        .max(15, 'Must be 15 characters or less')
+        .required('Required'),
+      lastName: Yup.string()
+        .max(20, 'Must be 20 characters or less')
+        .required('Required'),
+      email: Yup.string()
+        .email('Invalid email addresss`')
+        .required('Required'),
+    }),
+    onSubmit: values => {
+      alert(JSON.stringify(values, null, 2));
+    },
+  });
+```
