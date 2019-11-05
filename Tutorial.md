@@ -255,3 +255,23 @@ const SignupForm = () => {
   );
 };
 ```
+
+```jsx
+import { Formik, Field, Form, ErrorMessage } from 'formik';
+
+const SignupForm = () => {
+  return (
+    <Formik
+
+    >
+      <Form>
+
+        <label htmlFor="email">Email Address</label>
+        <Field id="email" type="email" />
+        <ErrorMessage name="firstName" />
+        <button type="submit">Submit</button>
+      </Form>
+    </Formik>
+  );
+};
+```
