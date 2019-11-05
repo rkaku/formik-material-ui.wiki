@@ -202,3 +202,56 @@ import * as Yup from 'yup';
   );
 };
 ```
+
+# Leveraging React Context
+
+```jsx
+import React from 'react';
+import { useFormik } from 'formik';
+
+// Create empty context
+const FormikContext = React.createContext({});
+
+// Place all of what's returned by useFormik onto context
+export const Formik = ({ children, ...props }) => {
+  const formikStateAndHelpers = useFormik(props);
+  return (
+    <FormikContext.Provider value={formikStateAndHelpers}>
+      {typeof children === 'function'
+        ? children(formikStateAndHelpers)
+        : children}
+    </FormikContext.Provider>
+  );
+};
+```
+
+# Formik
+
+```jsx
+import React from 'react';
+import { Formik } from 'formik';
+import * as Yup from 'yup';
+
+const SignupForm = () => {
+  return (
+    <Formik
+      initialValues={{ firstName: '', lastName: '', email: '' }}
+      validationSchema={Yup.object({
+
+      })}
+      onSubmit={(values, { setSubmitting }) => {
+        setTimeout(() => {
+          alert(JSON.stringify(values, null, 2));
+          setSubmitting(false);
+        }, 400);
+      }}
+    >
+      {formik => (
+        <form onSubmit={formik.handleSubmit}>
+
+        </form>
+      )}
+    </Formik>
+  );
+};
+```
