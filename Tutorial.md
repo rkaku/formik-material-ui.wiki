@@ -148,3 +148,9 @@ const validate = values => {
   );
 };
 ```
+
+```js
+      {formik.touched.email && formik.errors.email ? (
+        <div>{formik.errors.email}</div>
+      ) : null}
+```
