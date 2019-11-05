@@ -186,3 +186,19 @@ import * as Yup from 'yup';
     },
   });
 ```
+
+# Reducing Boilerplate
+
+```jsx
+  return (
+    <form onSubmit={formik.handleSubmit}>
+      <label htmlFor="email">Email Address</label>
+      <input id="email" {...formik.getFieldProps('email')} />
+      {formik.touched.email && formik.errors.email ? (
+        <div>{formik.errors.email}</div>
+      ) : null}
+      <button type="submit">Submit</button>
+    </form>
+  );
+};
+```
