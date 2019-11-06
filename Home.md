@@ -16,6 +16,8 @@
 
 [Formik + TypeScriptでフォームを実装してみる](https://qiita.com/k-jack/items/ef55ca7a1a70cc4d3f8d)
 
+[Formik で使う yup のスキーマパターン](https://qiita.com/dhythm/items/46e229fadce88396f354)
+
 # yarn add formik
 
 # yarn add yup
