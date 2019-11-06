@@ -10,7 +10,6 @@
 # Import
 
 ```js
-```js
 import * as React from 'react';
 
 import { 
