@@ -7,6 +7,40 @@
 - Switch
 - TextField
 
+# Import
+
+```js
+```js
+import * as React from 'react';
+
+import { 
+  Formik,
+  Form,
+  Field,
+} from 'formik';
+
+import {
+  TextField,
+  Switch,
+  Select,
+  fieldToTextField,
+  TextFieldProps,
+} from 'formik-material-ui';
+
+import {
+  Button,
+  FormControl,
+  LinearProgress,
+  MenuItem,
+  InputLabel,
+  FormControlLabel,
+} from '@material-ui/core';
+
+import MuiTextField from '@material-ui/core/TextField';
+```
+
+# MUI Component
+
 ```js
 import { Formik, Field, Form } from 'formik';
 
