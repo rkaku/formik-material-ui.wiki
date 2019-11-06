@@ -12,6 +12,8 @@
 
 [Formikを試してみた](https://qiita.com/okonomi/items/6aee9c4cfa9eeed6d8ea)
 
+[Formikのv2が気になる！](https://qiita.com/Hitomi_Nagano/items/710d76643184ba2258e3)
+
 # yarn add formik
 
 # yarn add yup
