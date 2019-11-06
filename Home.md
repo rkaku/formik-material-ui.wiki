@@ -14,6 +14,8 @@
 
 [Formikのv2が気になる！](https://qiita.com/Hitomi_Nagano/items/710d76643184ba2258e3)
 
+[Formik + TypeScriptでフォームを実装してみる](https://qiita.com/k-jack/items/ef55ca7a1a70cc4d3f8d)
+
 # yarn add formik
 
 # yarn add yup
